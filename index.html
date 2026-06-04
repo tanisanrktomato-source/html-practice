@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>はじめてのHTML</title>
+</head>
+<body>
+  <h1>はじめてのアプリ開発</h1>
+  <p id="message">ボタンを押してみてください。</p>
+  <button onclick="changeMessage()">クリック</button>
+
+  <script>
+    function changeMessage() {
+      document.getElementById("message").textContent = "できました！";
+    }
+  </script>
+</body>
+</html>
